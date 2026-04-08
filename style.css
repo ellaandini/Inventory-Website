@@ -1,0 +1,54 @@
+/* ===== BACKGROUND UNGU BIRU ===== */
+.dashboard-bg {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #4f46e5, #7c3aed);
+    padding: 60px 0;
+}
+
+/* ===== AREA PUTIH TENGAH ===== */
+.dashboard-container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* ===== CARD PUTIH BESAR ===== */
+.dashboard-card {
+    border-radius: 24px;
+    border: none;
+    background: #ffffff;
+}
+
+/* ===== HEADER CARD (BIRU GRADIENT) ===== */
+.dashboard-header {
+    background: linear-gradient(90deg, #2563eb, #3b82f6);
+    color: #fff;
+    padding: 20px 28px;
+    border-radius: 24px 24px 0 0;
+}
+
+.dashboard-header h5 {
+    font-size: 22px;
+    font-weight: 600;
+}
+
+/* ===== BODY ===== */
+.card-body {
+    padding: 32px;
+}
+
+/* ===== INPUT ===== */
+.form-control {
+    border-radius: 14px;
+    padding: 12px 14px;
+}
+
+/* ===== BUTTON ===== */
+.btn-success {
+    background: linear-gradient(90deg, #16a34a, #22c55e);
+    border: none;
+    border-radius: 14px;
+}
+
+.btn-secondary {
+    border-radius: 14px;
+}
